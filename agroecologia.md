@@ -16,7 +16,7 @@ Este informe resume el libro **Experimentos_Maiz_Agave.xlsx** y sus hojas export
 
 ## Gráfica comparativa de crecimiento
 
-La gráfica [grafica_crecimiento_tratamientos.png](Experimentos_Maiz_Agave_csv/grafica_crecimiento_tratamientos.png) muestra mapas de calor de altura en centímetros para las mediciones M1–M5.
+La gráfica muestra mapas de calor de altura en centímetros para las mediciones M1–M5.
 
 - Cada panel corresponde a una medición.
 - El eje horizontal muestra la concentración de suelo donante.
